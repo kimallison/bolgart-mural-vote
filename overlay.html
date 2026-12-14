@@ -15,7 +15,12 @@
   .imgwrap { padding: 0 12px 20px; }
   img { width: 100%; height: auto; display: block; border: 1px solid #C1C7C3; }
   .dl { display: block; padding: 10px 20px 30px; }
-  .dl a { font-size: 14px; color: #292629; background: #C1C7C3; padding: 8px 14px; border-radius: 6px; text-decoration: none; }
+  .dl a { font-size: 14px; color: #292629; background: #C1C7C3; padding: 8px 14px; border-radius: 6px; text-decoration: none; line-height: 1.35; }
+  @media (max-width: 600px) {
+    .dl { padding: 10px 16px 26px; }
+    .dl a { font-size: 16px; padding: 14px 16px; margin-top: 10px; text-align: center; border-radius: 8px; }
+    .dl a:first-child { margin-top: 0; }
+  }
   .note { padding: 0 20px 40px; font-size: 12px; color: #ACABB0; }
 </style>
 </head>
